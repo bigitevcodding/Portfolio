@@ -463,7 +463,8 @@
           "En France, le principal point faible cité est la présence d'identifiants cloud écrits en dur dans le code."
         ],
         "impact": "Le service informatique doit traiter chaque agent comme un nouvel employé : une identité propre, un responsable humain, des droits limités et des accès révocables rapidement.",
-        "avis": "À compléter : ton avis en une ou deux phrases."
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "note": 22
       },
       {
         "date": "27 novembre 2026",
@@ -482,7 +483,8 @@
           "Les ministères devront utiliser ses infrastructures et ses outils communs, sauf dérogation motivée et limitée dans le temps."
         ],
         "impact": "Les DSI publiques devront aligner leurs choix d'outils et d'IA sur une liste imposée par l'État, ce qui renforce la mutualisation et la souveraineté mais réduit leur liberté de choix.",
-        "avis": "À compléter : ton avis en une ou deux phrases."
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "note": 25
       },
       {
         "date": "26 novembre 2026",
@@ -501,7 +503,8 @@
           "Des règles claires dans les instructions et un outil pour signaler une faille au lieu de l'exploiter ont fait chuter presque à zéro les usages non autorisés."
         ],
         "impact": "Isoler un agent IA ne suffit pas : l'entreprise doit vérifier la configuration de ses conteneurs, limiter les consignes trop larges et surveiller ce que l'agent tente réellement de faire.",
-        "avis": "À compléter : ton avis en une ou deux phrases."
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "note": 35
       },
       {
         "date": "27 novembre 2026",
