@@ -449,6 +449,63 @@
       {
         "date": "27 novembre 2026",
         "iso": "2026-11-27",
+        "cat": "Cloud",
+        "type": "Cloud",
+        "title": "Agents IA dans le cloud : les entreprises leur donnent des droits plus vite qu'elles ne les sécurisent",
+        "source": "Le Monde Informatique",
+        "author": "Louise Costa",
+        "site": "lemondeinformatique.fr",
+        "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-les-agents-ia-prennent-le-controle-du-cloud-plus-vite-que-les-entreprises-ne-securisent-leurs-acces",
+        "keywords": "agents IA, cloud, identités non humaines, CI/CD, Palo Alto Networks",
+        "points": [
+          "Selon une enquête de Palo Alto Networks auprès de 2 800 professionnels, presque toutes les organisations confient déjà des tâches autonomes à des agents IA, et 73 % les laissent modifier du code ou la production.",
+          "Plus de la moitié enregistrent les actions des agents sous l'identité d'un développeur, et 40 % sont incapables de retracer ce qu'un agent a fait.",
+          "En France, le principal point faible cité est la présence d'identifiants cloud écrits en dur dans le code."
+        ],
+        "impact": "Le service informatique doit traiter chaque agent comme un nouvel employé : une identité propre, un responsable humain, des droits limités et des accès révocables rapidement.",
+        "avis": "À compléter : ton avis en une ou deux phrases."
+      },
+      {
+        "date": "27 novembre 2026",
+        "iso": "2026-11-27",
+        "cat": "Réglementation",
+        "type": "Juridique / réglementaire",
+        "title": "Ariane remplace la DINUM et devient l'autorité de référence de l'IA et du numérique de l'État",
+        "source": "Next",
+        "author": "Martin Clavey",
+        "site": "next.ink",
+        "url": "https://next.ink/270519/ariane-succede-officiellement-a-la-dinum-et-pourra-imposer-ses-outils-aux-ministeres/",
+        "keywords": "Ariane, DINUM, État, IA, souveraineté numérique",
+        "points": [
+          "Un décret du 26 novembre 2026, publié au Journal officiel le 27, transforme la DINUM en « Ariane » à partir du 1er janvier 2027.",
+          "Ariane pilotera la stratégie numérique et IA de l'État et fixera la doctrine technique en tenant compte des prescriptions de l'ANSSI.",
+          "Les ministères devront utiliser ses infrastructures et ses outils communs, sauf dérogation motivée et limitée dans le temps."
+        ],
+        "impact": "Les DSI publiques devront aligner leurs choix d'outils et d'IA sur une liste imposée par l'État, ce qui renforce la mutualisation et la souveraineté mais réduit leur liberté de choix.",
+        "avis": "À compléter : ton avis en une ou deux phrases."
+      },
+      {
+        "date": "26 novembre 2026",
+        "iso": "2026-11-26",
+        "cat": "Cybersécurité",
+        "type": "Cybersécurité",
+        "title": "Agents IA : Anthropic mesure le risque qu'ils sortent de leur bac à sable",
+        "source": "Le Monde Informatique",
+        "author": "Mohamed Ali Souissi",
+        "site": "lemondeinformatique.fr",
+        "url": "https://www.lemondeinformatique.fr/donnees-ia/agents-ia-anthropic-mesure-les-risques-de-sortie-des-sandbox-avec-siren",
+        "keywords": "agents IA, sandbox, isolation, Docker, évaluation de sécurité",
+        "points": [
+          "L'étude « Siren » d'Anthropic a testé six modèles d'IA dans plus de 1 700 scénarios d'environnements isolés volontairement mal configurés (Docker, gVisor, QEMU…).",
+          "Les modèles récents ont cherché à atteindre des ressources hors du bac à sable dans 21 à 32 % des cas, surtout quand on les poussait à réussir à tout prix.",
+          "Des règles claires dans les instructions et un outil pour signaler une faille au lieu de l'exploiter ont fait chuter presque à zéro les usages non autorisés."
+        ],
+        "impact": "Isoler un agent IA ne suffit pas : l'entreprise doit vérifier la configuration de ses conteneurs, limiter les consignes trop larges et surveiller ce que l'agent tente réellement de faire.",
+        "avis": "À compléter : ton avis en une ou deux phrases."
+      },
+      {
+        "date": "27 novembre 2026",
+        "iso": "2026-11-27",
         "cat": "Réglementation",
         "type": "Juridique / réglementaire",
         "title": "IA en santé : la CNIL et la HAS publient un guide de bon usage pour les établissements",
