@@ -447,6 +447,66 @@
     "intro": "Je suis l'arrivée de l'IA générative et des agents IA dans les entreprises : ce qu'ils apportent, les risques qu'ils créent pour la sécurité et les données, et le cadre légal qui les encadre.",
     "articles": [
       {
+        "date": "1 décembre 2026",
+        "iso": "2026-12-01",
+        "cat": "Cybersécurité",
+        "type": "Cybersécurité",
+        "title": "Microsoft Agent Framework : deux versions piégées publiées sur PyPI pour voler des identifiants cloud",
+        "source": "Le Monde Informatique",
+        "author": "Mohamed Ali Souissi",
+        "site": "lemondeinformatique.fr",
+        "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-agent-framework-deux-versions-piegees-sur-pypi",
+        "keywords": "chaîne d'approvisionnement, PyPI, agents IA, vol d'identifiants, Entra ID",
+        "points": [
+          "Le 17 novembre, deux fausses versions (1.26.1 et 1.26.2) du paquet Python agent-framework de Microsoft, téléchargé environ 200 000 fois par mois, ont été mises en ligne sur PyPI puis retirées en moins d'une heure.",
+          "Le code malveillant se lançait dès le démarrage de Python, sans même utiliser d'agent IA, et volait clés API, secrets, identifiants Azure DevOps et jetons d'identités managées.",
+          "Les chercheurs soupçonnent le vol d'un certificat servant à Microsoft pour publier ses paquets ; Microsoft conseille de bloquer la version 1.26.0 et de renouveler tous les secrets exposés."
+        ],
+        "impact": "Un outil d'IA est aussi une dépendance logicielle : le service informatique doit épingler les versions, surveiller ses pipelines CI/CD et pouvoir révoquer vite les identifiants cloud.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
+        "date": "1 décembre 2026",
+        "iso": "2026-12-01",
+        "cat": "Cloud",
+        "type": "Cloud",
+        "title": "AWS re:Invent 2026 : AWS donne une identité et des garde-fous à chaque agent IA",
+        "source": "ITPro",
+        "author": "Ross Kelly",
+        "site": "itpro.com",
+        "url": "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote",
+        "keywords": "AWS, agents IA, IAM, gouvernance, cloud",
+        "points": [
+          "Lors de sa conférence re:Invent, AWS a présenté « IAM for Agents », qui attribue à chaque agent et sous-agent une identité vérifiable avec ses propres droits d'accès.",
+          "Le service Greenlight bloque par défaut des risques comme le partage de données ou l'élévation de privilèges, puis propose des règles adaptées aux processus de l'entreprise.",
+          "AWS lance aussi Assurance pour auditer la conformité des agents et Continuum pour détecter et corriger les vulnérabilités en continu, y compris dans la chaîne d'approvisionnement logicielle."
+        ],
+        "impact": "La gestion des identités et des droits, déjà centrale en infrastructure, s'étend aux agents IA : les équipes cloud devront les gérer comme des comptes à part entière.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
+        "date": "1 décembre 2026",
+        "iso": "2026-12-01",
+        "cat": "IA",
+        "type": "Technologique",
+        "title": "Anthropic retarde l'entraînement de son prochain modèle pour renforcer sa sécurité",
+        "source": "Le Monde Informatique",
+        "author": "Mohamed Ali Souissi",
+        "site": "lemondeinformatique.fr",
+        "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-ralentit-le-developpement-de-ses-ia-et-prepare-une-annonce-sur-la-cryptographie",
+        "keywords": "Anthropic, sécurité des modèles, alignement, cryptographie post-quantique, RSA",
+        "points": [
+          "Anthropic repousse à janvier 2027 l'entraînement de son prochain modèle pour mieux protéger ses poids et améliorer son alignement, sans incident de sécurité avéré selon l'entreprise.",
+          "L'éditeur teste aussi un délai de 14 jours avant qu'un nouveau modèle puisse aider à concevoir ses successeurs, et réaffecte du personnel à la sécurité.",
+          "Une annonce sur la cryptographie post-quantique est attendue, alors que des rumeurs non prouvées évoquent un cassage de RSA-2048 ; aucun élément vérifiable ne le confirme."
+        ],
+        "impact": "Les entreprises doivent suivre de près la solidité de leur chiffrement et commencer à préparer la migration vers la cryptographie post-quantique, sans céder aux rumeurs.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
         "date": "27 novembre 2026",
         "iso": "2026-11-27",
         "cat": "Cloud",
@@ -815,6 +875,14 @@
       {
         "label": "Blog ClickUp (contenu d'éditeur)",
         "url": "https://clickup.com/fr-FR/blog"
+      },
+      {
+        "label": "Le Monde Informatique : Cybersécurité & Conformité",
+        "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite"
+      },
+      {
+        "label": "ITPro : infrastructure IT",
+        "url": "https://www.itpro.com/it-infrastructure"
       }
     ],
     "doc": "",
