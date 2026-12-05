@@ -447,6 +447,66 @@
     "intro": "Je suis l'arrivée de l'IA générative et des agents IA dans les entreprises : ce qu'ils apportent, les risques qu'ils créent pour la sécurité et les données, et le cadre légal qui les encadre.",
     "articles": [
       {
+        "date": "4 décembre 2026",
+        "iso": "2026-12-04",
+        "cat": "Cybersécurité",
+        "type": "Cybersécurité",
+        "title": "IA et cryptographie : l'ANSSI appelle à accélérer la migration post-quantique",
+        "source": "Le Monde Informatique",
+        "author": "Mohamed Ali Souissi",
+        "site": "lemondeinformatique.fr",
+        "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030",
+        "keywords": "ANSSI, cryptographie post-quantique, IA, crypto-agilité, PKI",
+        "points": [
+          "Dans un avis du 4 décembre, l'ANSSI estime que les progrès récents de l'IA sur les problèmes mathématiques de la cryptographie ne sont pas une menace immédiate, mais ne changent rien à l'urgence de migrer.",
+          "Elle recommande d'hybrider algorithmes classiques et post-quantiques, d'utiliser les paramètres de sécurité les plus élevés et de rendre les systèmes « crypto-agiles ».",
+          "Objectif : tous les systèmes sensibles migrés fin 2030, avec des exigences post-quantiques dans les qualifications ANSSI dès 2027 pour les produits les plus critiques."
+        ],
+        "impact": "Le service informatique doit cartographier où la cryptographie est utilisée (PKI, VPN, certificats, authentification) et exiger des fournisseurs des solutions capables d'évoluer.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
+        "date": "3 décembre 2026",
+        "iso": "2026-12-03",
+        "cat": "Cloud",
+        "type": "Cloud",
+        "title": "Snowflake investit plusieurs milliards de dollars dans Azure pour développer les agents IA",
+        "source": "Le Monde Informatique",
+        "author": "Louise Costa",
+        "site": "lemondeinformatique.fr",
+        "url": "https://www.lemondeinformatique.fr/donnees-ia/snowflake-investit-plusieurs-milliards-de-dollars-dans-azure-pour-accelerer-l-ia-agentique",
+        "keywords": "Snowflake, Microsoft Azure, agents IA, gouvernance des données, Apache Iceberg",
+        "points": [
+          "Snowflake s'engage à dépenser plusieurs milliards de dollars sur environ cinq ans dans Azure, contre un milliard dans l'accord précédent.",
+          "Son offre Cortex AI sera reliée à Microsoft Foundry et Copilot pour que les agents IA utilisent les données de l'entreprise de façon encadrée.",
+          "Les deux éditeurs misent sur des formats ouverts comme Apache Iceberg et sur 20 régions Azure pour éviter de copier les données et respecter leur localisation."
+        ],
+        "impact": "Pour une entreprise, la qualité et la gouvernance des données deviennent la condition pour déployer des agents IA fiables, et le choix du cloud se fait de plus en plus autour de ces plateformes de données.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
+        "date": "2 décembre 2026",
+        "iso": "2026-12-02",
+        "cat": "IA",
+        "type": "Technologique",
+        "title": "Sécurité de l'IA : les entreprises découvrent le risque de leurs propres agents",
+        "source": "Journal du Net",
+        "author": "Khaled Ben Driss (WEVIOO)",
+        "site": "journaldunet.com",
+        "url": "https://www.journaldunet.com/cybersecurite/1559269-securite-de-l-ia-les-entreprises-decouvrent-le-risque-de-leurs-propres-agents/",
+        "keywords": "agents IA, RSSI, fuite de données, injection de prompt, gouvernance",
+        "points": [
+          "Selon une enquête d'Andreessen Horowitz auprès de 100 RSSI, 55 % des grandes entreprises ont déjà connecté des agents IA à leurs applications, notamment via MCP.",
+          "Leurs craintes principales : la fuite de données sensibles, des agents qui dépassent leurs droits ou sont compromis, et l'injection de prompt.",
+          "L'auteur conseille d'inventorier les agents et leurs accès, d'exiger une validation humaine pour les actions sensibles et de mesurer le temps de correction des failles."
+        ],
+        "impact": "Avant d'acheter de nouveaux outils, le service informatique doit savoir quels agents tournent dans l'entreprise, qui en est responsable et à quelles ressources ils accèdent.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
         "date": "1 décembre 2026",
         "iso": "2026-12-01",
         "cat": "Cybersécurité",
@@ -883,6 +943,10 @@
       {
         "label": "ITPro : infrastructure IT",
         "url": "https://www.itpro.com/it-infrastructure"
+      },
+      {
+        "label": "Journal du Net : cybersécurité",
+        "url": "https://www.journaldunet.com/cybersecurite/"
       }
     ],
     "doc": "",
