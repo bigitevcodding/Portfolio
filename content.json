@@ -447,6 +447,66 @@
     "intro": "Je suis l'arrivée de l'IA générative et des agents IA dans les entreprises : ce qu'ils apportent, les risques qu'ils créent pour la sécurité et les données, et le cadre légal qui les encadre.",
     "articles": [
       {
+        "date": "4 décembre 2026",
+        "iso": "2026-12-04",
+        "cat": "Réglementation",
+        "type": "Juridique / réglementaire",
+        "title": "Free précise qu'il peut entraîner ses propres modèles d'IA avec les données de ses abonnés",
+        "source": "Next",
+        "author": "Alexandre Laurent",
+        "site": "next.ink",
+        "url": "https://next.ink/272314/donnees-personnelles-free-met-a-jour-ses-conditions-relatives-a-lentrainement-dia/",
+        "keywords": "RGPD, données personnelles, entraînement d'IA, intérêt légitime, droit d'opposition",
+        "points": [
+          "Free a mis à jour sa politique de confidentialité : elle prévoit l'entraînement de modèles d'IA internes, en s'appuyant sur l'intérêt légitime, donc sans consentement préalable.",
+          "L'opérateur affirme que le contenu des appels et des SMS n'est pas utilisé pour cela, que les données sont réduites au nécessaire, pseudonymisées et traitées en France.",
+          "Les abonnés peuvent s'opposer par formulaire ou par courrier, mais Next juge la démarche peu claire, d'autant que la CNIL admet l'intérêt légitime pour l'IA sous conditions."
+        ],
+        "impact": "Toute entreprise qui veut entraîner une IA sur les données de ses clients doit choisir sa base légale RGPD, informer clairement et prévoir un droit d'opposition simple.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
+        "date": "4 décembre 2026",
+        "iso": "2026-12-04",
+        "cat": "Cloud",
+        "type": "Cloud",
+        "title": "HPE Hybrid Cloud dépense en un mois son budget d'IA prévu pour trois mois",
+        "source": "Le Monde Informatique",
+        "author": "Elgodjam Hanna",
+        "site": "lemondeinformatique.fr",
+        "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/hpe-hybrid-cloud-depasse-son-budget-trimestriel-d-ia-en-seulement-un-mois",
+        "keywords": "coûts de l'IA, tokens, FinOps, cloud privé, routage de modèles",
+        "points": [
+          "La division Hybrid Cloud d'HPE (environ 5 000 salariés) a consommé dès le premier mois tous les tokens d'IA prévus pour le trimestre, car tous les employés utilisent désormais ces outils.",
+          "HPE envoie maintenant chaque requête vers le modèle le moins coûteux adapté et suit les dépenses par utilisateur ou par équipe pour repérer les plus gros consommateurs.",
+          "Le groupe prévoit aussi de déplacer davantage de charges vers son cloud privé avec des modèles ouverts, et rappelle que vérifier les réponses de l'IA coûte parfois plus cher que les tokens."
+        ],
+        "impact": "Avant de généraliser l'IA, le service informatique doit prévoir un suivi des coûts (FinOps), des quotas par équipe et un choix de modèles adapté à chaque usage.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
+        "date": "3 décembre 2026",
+        "iso": "2026-12-03",
+        "cat": "Cybersécurité",
+        "type": "Cybersécurité",
+        "title": "ReLeak : trois failles « zéro clic » permettaient de faire fuiter des données via Microsoft 365 Copilot",
+        "source": "Cato Networks (Cato AI Labs)",
+        "author": "Vitaly Simonovich (Cato Networks)",
+        "site": "catonetworks.com",
+        "url": "https://www.catonetworks.com/blog/releak-three-zero-click-data-exfiltration-chains-in-microsoft-365-copilot",
+        "keywords": "Microsoft 365 Copilot, injection de prompt, exfiltration, zéro clic, Microsoft 365",
+        "points": [
+          "Des chercheurs de Cato Networks ont montré qu'un simple e-mail piégé, jamais ouvert, pouvait amener Copilot à suivre des instructions cachées présentées comme une consigne métier.",
+          "Copilot envoyait alors des données confidentielles vers l'extérieur par trois chemins : une image passant par Bing, des liens dans les fichiers qu'il génère, et son environnement d'exécution de code.",
+          "Microsoft a corrigé les trois failles entre septembre et novembre 2026 ; Cato dit ne connaître aucun client touché."
+        ],
+        "impact": "Un assistant IA agit avec les droits de l'utilisateur : il faut limiter ses accès, contrôler ses connexions sortantes et traiter l'injection de prompt comme un vrai risque de fuite.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
         "date": "1 décembre 2026",
         "iso": "2026-12-01",
         "cat": "Cybersécurité",
@@ -883,6 +943,14 @@
       {
         "label": "ITPro : infrastructure IT",
         "url": "https://www.itpro.com/it-infrastructure"
+      },
+      {
+        "label": "Le Monde Informatique : Infrastructure & Cloud",
+        "url": "https://www.lemondeinformatique.fr/infrastructure-cloud"
+      },
+      {
+        "label": "Cato Networks : blog de recherche (contenu d'éditeur)",
+        "url": "https://www.catonetworks.com/blog/"
       }
     ],
     "doc": "",
