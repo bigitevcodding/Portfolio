@@ -447,6 +447,66 @@
     "intro": "Je suis l'arrivée de l'IA générative et des agents IA dans les entreprises : ce qu'ils apportent, les risques qu'ils créent pour la sécurité et les données, et le cadre légal qui les encadre.",
     "articles": [
       {
+        "date": "8 décembre 2026",
+        "iso": "2026-12-08",
+        "cat": "Réglementation",
+        "type": "Juridique / réglementaire",
+        "title": "PANAME : la CNIL et l'ANSSI publient un outil open source pour tester les fuites de données des modèles d'IA",
+        "source": "ANSSI",
+        "author": "ANSSI (avec la CNIL, Inria et le PEReN)",
+        "site": "cyber.gouv.fr",
+        "url": "https://cyber.gouv.fr/actualites/la-cnil-inria-le-peren-et-lanssi-publient-paname/",
+        "keywords": "PANAME, RGPD, confidentialité, audit de modèles d'IA, open source",
+        "points": [
+          "La CNIL, Inria, le PEReN et l'ANSSI publient PANAME, une bibliothèque open source qui mesure si un modèle d'IA a « mémorisé » des données personnelles.",
+          "L'outil simule plusieurs attaques (inférence d'appartenance, reconstruction de données, inférence d'attributs) sur des modèles locaux ou accessibles par API, puis produit un rapport.",
+          "Testé par une trentaine d'entreprises, il ne garantit rien à lui seul : un audit sans alerte n'exclut pas tout risque de fuite."
+        ],
+        "impact": "Une entreprise qui entraîne ou adapte un modèle sur ses propres données peut intégrer ce test dans son cycle de développement pour prouver sa conformité RGPD.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
+        "date": "8 décembre 2026",
+        "iso": "2026-12-08",
+        "cat": "Cybersécurité",
+        "type": "Cybersécurité",
+        "title": "Plan cyber de l'État : 130 millions d'euros sur 200 consacrés à l'IA défensive",
+        "source": "Le Monde Informatique",
+        "author": "Louise Costa",
+        "site": "lemondeinformatique.fr",
+        "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-130-m-fleches-vers-l-ia-defensive-dans-le-plan-de-200-millions-de-l-etat",
+        "keywords": "France 2030, IA défensive, SOC, cryptographie post-quantique, souveraineté",
+        "points": [
+          "Sur les 200 millions d'euros du plan cybersécurité de France 2030, 130 millions vont à l'IA appliquée à la défense.",
+          "Objectif : des centres de supervision (SOC) plus automatisés, une réponse aux incidents plus rapide et des outils qui trouvent seuls les failles logicielles.",
+          "Les 70 millions restants financent la cryptographie post-quantique, la sécurité des télécoms et la réduction de la dépendance aux fournisseurs étrangers."
+        ],
+        "impact": "Les équipes sécurité vont voir arriver des outils français de détection et de réponse dopés à l'IA, et les compétences SOC + IA deviennent un atout recherché.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
+        "date": "7 décembre 2026",
+        "iso": "2026-12-07",
+        "cat": "IA",
+        "type": "Technologique",
+        "title": "IA agentique : les grandes entreprises passent des assistants à la refonte de leurs processus",
+        "source": "LeMagIT",
+        "author": "Gaétan Raoul",
+        "site": "lemagit.fr",
+        "url": "https://www.lemagit.fr/actualites/366655772/Adopt-AI-Lindustrialisation-de-lIA-agentique-pousse-les-entreprises-a-revoir-leurs-processus",
+        "keywords": "IA agentique, processus métiers, gouvernance, coûts, Adopt AI",
+        "points": [
+          "Au salon Adopt AI, plusieurs grands groupes (Servier, Accor, LVMH, Nestlé) expliquent que les assistants IA individuels n'ont pas supprimé les goulets d'étranglement.",
+          "Ils déploient désormais des agents sur des processus entiers, par exemple le tri des e-mails fournisseurs ou la préparation de devis connectée au CRM.",
+          "Les freins cités : le coût des jetons, la multiplication incontrôlée des agents et la nécessité de nommer un responsable métier pour chaque processus automatisé."
+        ],
+        "impact": "Le service informatique doit cadrer les agents (inventaire, coûts, accès aux applications métiers) et travailler avec les métiers pour décider qui en est responsable.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
         "date": "4 décembre 2026",
         "iso": "2026-12-04",
         "cat": "Cybersécurité",
@@ -947,6 +1007,10 @@
       {
         "label": "Journal du Net : cybersécurité",
         "url": "https://www.journaldunet.com/cybersecurite/"
+      },
+      {
+        "label": "LeMagIT : actualités IT",
+        "url": "https://www.lemagit.fr/actualites"
       }
     ],
     "doc": "",
