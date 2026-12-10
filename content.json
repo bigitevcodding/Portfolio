@@ -276,7 +276,7 @@
         {
           "title": "AP 1 - Sécurisation d'un serveur Linux (hardening)",
           "text": "Durcissement d'un serveur Ubuntu 24.04 comme s'il était exposé sur Internet : accès SSH protégé, compte root bloqué, pare-feu, blocage des attaques par force brute et mises à jour de sécurité automatiques, vérifiés avec Nmap.",
-          "image": "img/ap1-nmap.webp",
+          "image": "img/ap1-cover-linux.webp",
           "tags": [
             "Linux",
             "Cybersécurité",
@@ -325,6 +325,11 @@
               "text": "J'ai scanné le serveur comme le ferait un attaquant. Sur 1 000 ports testés, un seul est ouvert : le port 2222, avec le service SSH. Tout le reste est fermé, la surface d'attaque est donc bien réduite."
             },
             {
+              "label": "Capture",
+              "image": "img/ap1-nmap.webp",
+              "caption": "Sur 1 000 ports testés, un seul est ouvert : le port 2222 (SSH)."
+            },
+            {
               "label": "Avant / après",
               "text": "- **Port SSH** : 22, la cible de tous les scans → 2222.\n- **Connexion** : par mot de passe, vulnérable aux attaques par force brute → par clé ED25519 uniquement.\n- **Compte root** : accessible en SSH → connexion interdite et mot de passe verrouillé.\n- **Droits** : pas de séparation des rôles → utilisateurs sans droits, un seul compte admin.\n- **Pare-feu** : aucun → seul le port 2222 est ouvert.\n- **Force brute** : aucune protection → bannissement automatique après 3 échecs.\n- **Mises à jour** : manuelles → correctifs de sécurité installés automatiquement."
             },
@@ -351,7 +356,7 @@
         {
           "title": "AP 2 - Sauvegarde automatique d'un switch Cisco",
           "text": "Sauvegarde chaque nuit de la configuration d'un switch Cisco 2960 vers un serveur Ubuntu, en SSH, avec horodatage, journal, rotation sur 30 jours et procédure de restauration testée.",
-          "image": "img/ap2-wireshark-ssh.webp",
+          "image": "img/ap2-cover-cisco.webp",
           "tags": [
             "Cisco",
             "Linux",
@@ -398,6 +403,11 @@
             {
               "label": "La preuve avec Wireshark",
               "text": "J'ai capturé le trafic pendant une sauvegarde. On voit la connexion SSH version 2 entre Ubuntu et le switch, puis la négociation du chiffrement. Tout le reste de l'échange, dont la configuration elle-même, est chiffré et illisible. C'est la raison du choix de SSH plutôt que TFTP, qui enverrait la configuration en clair sur le réseau."
+            },
+            {
+              "label": "Capture",
+              "image": "img/ap2-wireshark-ssh.webp",
+              "caption": "Capture Wireshark : connexion SSH entre Ubuntu et le switch, puis échange chiffré."
             },
             {
               "label": "Restauration testée",
