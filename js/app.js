@@ -211,7 +211,7 @@ function renderSite() {
     return `<span class="w${hl ? ' accent serif' : ''}" style="opacity:${window.__scrollReady ? 1 : .15}">${hl ? esc(hl[1]) : esc(w)}</span>${hl && hl[2] ? `<span class="w" style="opacity:${window.__scrollReady ? 1 : .15}">${esc(hl[2])}</span>` : ''}`;
   }).join(' ');
   $('#mail-big').textContent = S.email; $('#mail-big').href = 'mailto:' + encodeURI(S.email || ''); fitMail();
-  $('#contact-links').innerHTML = (S.links || []).filter(l => l && l.href).map(l => `<a class="btn" href="${safeUrl(l.href)}" target="_blank" rel="noopener noreferrer">${esc(l.label)} ↗</a>`).join('')
+  $('#contact-links').innerHTML = (S.links || []).filter(l => l && l.href).map(l => /^#\//.test(l.href) ? `<a class="btn" href="${esc(l.href)}">${esc(l.label)} →</a>` : `<a class="btn" href="${safeUrl(l.href)}" target="_blank" rel="noopener noreferrer">${esc(l.label)} ↗</a>`).join('')
     + (S.email ? `<button class="btn" type="button" id="copy-mail">Copier l'adresse</button>` : '');
   checkLinks();
   $('#foot-l').textContent = S.footerLeft || ''; $('#foot-r').textContent = S.footerRight || '';
@@ -560,6 +560,21 @@ function veilleHTML() {
     ${V.doc || adm ? `<section class="sec"><h3 class="mono muted">Présentation</h3><div class="sec-body">${docHTML(V)}</div></section>` : ''}
   </div>`;
 }
+function cvHTML() {
+  const S = CONFIG.site || {}, mail = S.email || '';
+  return `<div class="wrap">
+    <a href="#/" class="back pg-anim">← Retour</a>
+    <p class="mono muted mt-12 pg-anim">Curriculum vitae</p>
+    <h1 class="pg-title"><span class="mask"><span class="mask-in">Mon <span class="serif accent">CV</span></span></span></h1>
+    <p class="pg-lead pg-anim">Alternant infrastructure et réseaux chez OPmobility, en BTS SIO option SISR. Une page, à lire ici ou à télécharger.</p>
+    <div class="flex flex-wrap gap-3 pg-anim" style="margin:28px 0 36px">
+      <a class="btn" href="cv.pdf" download="CV-Tevin-Bouvet.pdf">Télécharger le PDF ↓</a>
+      <a class="btn" href="cv.pdf" target="_blank" rel="noopener">Ouvrir dans un onglet ↗</a>
+      ${mail ? `<a class="btn" href="mailto:${esc(encodeURI(mail))}">Me contacter</a>` : ''}
+    </div>
+    <div class="cv-sheet pg-anim">${fig('img/cv-apercu.webp', 'CV de Tévin Bouvet — cliquez pour agrandir')}</div>
+  </div>`;
+}
 function legalHTML() {
   const mail = (CONFIG.site && CONFIG.site.email) || '', name = esc(`${CONFIG.site.firstName || ''} ${CONFIG.site.lastName || ''}`.trim());
   const sec = (h, body) => `<section class="sec in"><h3 class="mono muted">${h}</h3><div class="sec-body">${body}</div></section>`;
@@ -577,7 +592,7 @@ function legalHTML() {
     <p class="mono muted" style="font-size:11px;padding:30px 0 10px">Dernière mise à jour : 16 novembre 2026</p>
   </div>`;
 }
-const pageHTML = t => t === 'info' ? infoHTML() : t === 'certs' ? certsHTML() : t === 'veille' ? veilleHTML() : t === 'legal' ? legalHTML() : projectHTML(findItem(t));
+const pageHTML = t => t === 'cv' ? cvHTML() : t === 'info' ? infoHTML() : t === 'certs' ? certsHTML() : t === 'veille' ? veilleHTML() : t === 'legal' ? legalHTML() : projectHTML(findItem(t));
 function infoHTML() {
   const I = CONFIG.info || { headline: '', facts: [], blocks: [] };
   return `<div class="wrap">
@@ -620,7 +635,7 @@ function animatePage() {
   page.querySelectorAll('.v-card').forEach((c, i) => gsap.fromTo(c, { y: 18, opacity: 0 }, { y: 0, opacity: 1, duration: .7, ease: 'power3.out', delay: .25 + i * .06 }));
 }
 const BASE_TITLE = document.title;
-const pageName = t => t === 'home' ? 'Accueil' : t === 'info' ? 'Info' : t === 'certs' ? 'Certifications' : t === 'veille' ? 'Veille' : t === 'legal' ? 'Mentions légales' : (findItem(t) || {}).title || '';
+const pageName = t => t === 'home' ? 'Accueil' : t === 'info' ? 'Info' : t === 'certs' ? 'Certifications' : t === 'veille' ? 'Veille' : t === 'legal' ? 'Mentions légales' : t === 'cv' ? 'CV' : (findItem(t) || {}).title || '';
 const progress = $('#progress i');
 const setProgress = () => { const max = page.scrollHeight - page.clientHeight; if (progress) progress.style.transform = `scaleX(${max > 40 ? Math.min(1, page.scrollTop / max) : 0})`; };
 page.addEventListener('scroll', setProgress, { passive: true });
@@ -684,13 +699,14 @@ function route(instant) {
   if (h === '#/certs') return go('certs', instant);
   if (h === '#/veille') return go('veille', instant);
   if (h === '#/mentions-legales') return go('legal', instant);
+  if (h === '#/cv') return go('cv', instant);
   go('home', instant);
 }
 addEventListener('hashchange', () => route());
 // Clic sur Info / Certifications / Retour : on navigue directement (même si l'adresse est déjà la bonne)
 document.addEventListener('click', e => {
   const a = e.target.closest('a[href^="#/"]'); if (!a || e.defaultPrevented || e.metaKey || e.ctrlKey) return;
-  const h = a.getAttribute('href'); if (!/^#\/(info|certs|veille|mentions-legales|p\/.+)?$/.test(h)) return;
+  const h = a.getAttribute('href'); if (!/^#\/(info|certs|veille|cv|mentions-legales|p\/.+)?$/.test(h)) return;
   e.preventDefault();
   if (location.hash !== h) history.pushState(null, '', h);
   route();
