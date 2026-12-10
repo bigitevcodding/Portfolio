@@ -274,6 +274,81 @@
       "sub": "Réalisations scolaires",
       "items": [
         {
+          "title": "AP 1 - Sécurisation d'un serveur Linux (hardening)",
+          "text": "Durcissement d'un serveur Ubuntu 24.04 comme s'il était exposé sur Internet : accès SSH protégé, compte root bloqué, pare-feu, blocage des attaques par force brute et mises à jour de sécurité automatiques, vérifiés avec Nmap.",
+          "image": "img/ap1-nmap.webp",
+          "tags": [
+            "Linux",
+            "Cybersécurité",
+            "SSH",
+            "Pare-feu"
+          ],
+          "meta": [
+            [
+              "Cadre",
+              "BTS SIO, atelier de professionnalisation 1"
+            ],
+            [
+              "Système",
+              "Ubuntu 24.04 LTS, VM VMware"
+            ],
+            [
+              "Outils",
+              "UFW, Fail2Ban, Nmap"
+            ]
+          ],
+          "blocks": [
+            {
+              "label": "À quoi ça sert",
+              "text": "Un serveur installé « par défaut » laisse beaucoup de portes ouvertes : port SSH connu de tous, compte root accessible, connexion par simple mot de passe. Les robots qui scannent Internet testent ces failles en permanence. Le hardening consiste à **réduire la surface d'attaque** : fermer tout ce qui ne sert pas et protéger ce qui reste ouvert."
+            },
+            {
+              "label": "Objectif",
+              "text": "- Installer un serveur Linux (Ubuntu 24.04 LTS).\n- Réduire la surface d'attaque.\n- Mettre en place des protections et vérifier qu'elles fonctionnent."
+            },
+            {
+              "label": "Comment je l'ai fait",
+              "text": "1. **Comptes et droits** : deux utilisateurs simples (user1, user2) sans droits, et un compte admin ajouté au groupe sudo. Chacun n'a que les droits dont il a besoin.\n2. **SSH sur un autre port** : passage du port 22 au port 2222, pour éviter la plupart des scans automatiques.\n3. **Compte root bloqué** : connexion root interdite en SSH (PermitRootLogin no) et mot de passe root verrouillé. On passe par sudo, ce qui laisse une trace de qui fait quoi.\n4. **Connexion par clé** : création d'une clé ED25519, puis désactivation de la connexion par mot de passe (PasswordAuthentication no). Sans la clé privée, impossible de se connecter.\n5. **Pare-feu UFW** : tout est fermé sauf le port 2222.\n6. **Fail2Ban** : après 3 échecs de connexion, l'adresse IP est bannie pendant 10 minutes.\n7. **Mises à jour automatiques** : unattended-upgrades installe tout seul les correctifs de sécurité.\n8. **Contrôle** : lecture des journaux de connexion, puis scan du serveur avec Nmap."
+            },
+            {
+              "label": "Le pare-feu",
+              "image": "img/ap1-ufw.webp",
+              "caption": "UFW est actif et n'autorise que le port SSH 2222, en IPv4 et en IPv6."
+            },
+            {
+              "label": "Fail2Ban en action",
+              "image": "img/ap1-fail2ban.webp",
+              "caption": "Test d'attaque : après 3 mots de passe faux, l'adresse IP est automatiquement bannie."
+            },
+            {
+              "label": "La vérification avec Nmap",
+              "text": "J'ai scanné le serveur comme le ferait un attaquant. Sur 1 000 ports testés, un seul est ouvert : le port 2222, avec le service SSH. Tout le reste est fermé, la surface d'attaque est donc bien réduite."
+            },
+            {
+              "label": "Avant / après",
+              "text": "- **Port SSH** : 22, la cible de tous les scans → 2222.\n- **Connexion** : par mot de passe, vulnérable aux attaques par force brute → par clé ED25519 uniquement.\n- **Compte root** : accessible en SSH → connexion interdite et mot de passe verrouillé.\n- **Droits** : pas de séparation des rôles → utilisateurs sans droits, un seul compte admin.\n- **Pare-feu** : aucun → seul le port 2222 est ouvert.\n- **Force brute** : aucune protection → bannissement automatique après 3 échecs.\n- **Mises à jour** : manuelles → correctifs de sécurité installés automatiquement."
+            },
+            {
+              "label": "Difficultés et solutions",
+              "text": "- **Fail2Ban ne voyait aucune tentative** : sur les versions récentes d'Ubuntu, les journaux passent par journald et le fichier /var/log/auth.log n'existe plus par défaut. Fail2Ban cherchait aussi le mauvais nom de service (sshd au lieu de ssh). J'ai recréé le fichier auth.log et relancé rsyslog, et les bannissements ont fonctionné.\n- **Ordre des étapes** : avant de bloquer root, j'ai vérifié qu'un autre compte avait bien les droits administrateur, pour ne pas me retrouver enfermé dehors."
+            },
+            {
+              "label": "Compétences",
+              "list": [
+                "Administration Linux (comptes, droits, services)",
+                "Sécurisation des accès SSH",
+                "Pare-feu UFW et Fail2Ban",
+                "Gestion des mises à jour de sécurité",
+                "Audit avec Nmap et lecture des journaux"
+              ]
+            },
+            {
+              "label": "Ce que j'ajouterais",
+              "text": "- Limiter SSH aux seules adresses IP des administrateurs.\n- Un audit automatique avec Lynis pour obtenir un score avant / après.\n- L'envoi des journaux vers un outil de supervision comme Wazuh.\n- Une alerte par e-mail quand une adresse IP est bannie."
+            }
+          ]
+        },
+        {
           "title": "AP 2 - Sauvegarde automatique d'un switch Cisco",
           "text": "Sauvegarde chaque nuit de la configuration d'un switch Cisco 2960 vers un serveur Ubuntu, en SSH, avec horodatage, journal, rotation sur 30 jours et procédure de restauration testée.",
           "image": "img/ap2-wireshark-ssh.webp",
