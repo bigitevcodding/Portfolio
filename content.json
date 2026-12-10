@@ -274,8 +274,79 @@
       "sub": "Réalisations scolaires",
       "items": [
         {
-          "title": "Title",
-          "text": "Écris ce que tu veux ici."
+          "title": "AP 2 - Sauvegarde automatique d'un switch Cisco",
+          "text": "Sauvegarde chaque nuit de la configuration d'un switch Cisco 2960 vers un serveur Ubuntu, en SSH, avec horodatage, journal, rotation sur 30 jours et procédure de restauration testée.",
+          "image": "img/ap2-wireshark-ssh.webp",
+          "tags": [
+            "Cisco",
+            "Linux",
+            "SSH",
+            "Automatisation"
+          ],
+          "meta": [
+            [
+              "Cadre",
+              "BTS SIO, atelier de professionnalisation 2"
+            ],
+            [
+              "Matériel",
+              "Switch Cisco 2960, VM Ubuntu, pfSense"
+            ],
+            [
+              "Planification",
+              "Tous les jours à 2 h"
+            ]
+          ],
+          "blocks": [
+            {
+              "label": "À quoi ça sert",
+              "text": "La configuration d'un switch (VLAN, ports, comptes, accès SSH) représente des heures de travail. Si le switch tombe en panne ou si quelqu'un fait une erreur, sans sauvegarde il faut tout refaire à la main. Ce projet garde chaque jour une copie de la configuration, pour pouvoir remettre le switch en état en quelques minutes."
+            },
+            {
+              "label": "Objectif",
+              "text": "- Sauvegarder automatiquement la configuration en cours (running-config) du switch.\n- Stocker les sauvegardes sur un serveur réservé aux administrateurs.\n- Horodater chaque fichier et garder une trace des réussites et des échecs.\n- Conserver au moins 30 jours de sauvegardes avec une rotation automatique.\n- Savoir restaurer le switch à partir d'une sauvegarde."
+            },
+            {
+              "label": "Comment je l'ai fait",
+              "text": "1. **Vérification du switch** : IOS 15.0 avec chiffrement (image K9), SSH version 2 actif, Telnet désactivé sur les lignes d'accès.\n2. **Serveur de sauvegarde** : une VM Ubuntu avec une adresse IP fixe sur le réseau d'administration, et un dossier de sauvegarde accessible uniquement aux administrateurs.\n3. **Compte dédié** : un compte de service sur le switch, utilisé seulement par le script, pour ne jamais passer par un compte personnel.\n4. **Script de sauvegarde** : il se connecte en SSH au switch, récupère la configuration et l'enregistre dans un fichier daté (ex. SW-TEVIN_2026-10-03_11-09-30.cfg). Chaque essai est écrit dans un journal, avec « OK » ou « ERREUR ».\n5. **Rotation** : le script supprime les fichiers de plus de 30 jours et garde toujours les 30 dernières sauvegardes.\n6. **Planification** : une tâche cron lance le script tous les jours à 2 h du matin, sans intervention humaine."
+            },
+            {
+              "label": "Une sauvegarde réussie",
+              "image": "img/ap2-sauvegarde-log.webp",
+              "caption": "Le fichier daté est créé (3 553 octets) et le journal indique « OK - Sauvegarde réussie » puis « Rotation effectuée »."
+            },
+            {
+              "label": "La planification",
+              "image": "img/ap2-cron.webp",
+              "caption": "La tâche cron lance la sauvegarde chaque nuit à 2 h et garde ses messages dans un fichier de log."
+            },
+            {
+              "label": "La preuve avec Wireshark",
+              "text": "J'ai capturé le trafic pendant une sauvegarde. On voit la connexion SSH version 2 entre Ubuntu et le switch, puis la négociation du chiffrement. Tout le reste de l'échange, dont la configuration elle-même, est chiffré et illisible. C'est la raison du choix de SSH plutôt que TFTP, qui enverrait la configuration en clair sur le réseau."
+            },
+            {
+              "label": "Restauration testée",
+              "text": "Une sauvegarde ne sert que si on sait la restaurer. J'ai donc simulé une panne : changement du nom du switch et ajout d'un VLAN de test. J'ai ensuite renvoyé la dernière sauvegarde saine vers le switch et je l'ai appliquée avec « configure replace », qui remet exactement la configuration sauvegardée. Le switch a retrouvé son nom et ses VLAN d'origine, puis j'ai relancé une sauvegarde pour vérifier que tout fonctionnait encore."
+            },
+            {
+              "label": "Difficultés et solutions",
+              "text": "- **Switch ancien** : il n'accepte que d'anciens algorithmes de chiffrement SSH. Je les ai autorisés uniquement pour la connexion vers ce switch.\n- **Clé SSH déjà connue** : après une réinstallation, Ubuntu refusait la connexion. J'ai supprimé l'ancienne clé enregistrée avant de me reconnecter.\n- **Restauration** : SCP n'était pas utilisable sur ce switch, j'ai donc utilisé TFTP, mais seulement le temps de la restauration, sur le réseau d'administration. Le service est arrêté et les fichiers temporaires supprimés juste après.\n- **Configuration réseau d'Ubuntu** : une erreur d'indentation dans le fichier netplan bloquait l'adresse IP fixe. Je l'ai corrigée avant de continuer."
+            },
+            {
+              "label": "Compétences",
+              "list": [
+                "Administration d'un switch Cisco (IOS, SSH, comptes)",
+                "Linux : réseau, droits, scripts Bash, cron",
+                "Sécurisation des accès et des sauvegardes",
+                "Analyse de trafic avec Wireshark",
+                "Rédaction d'une procédure de restauration"
+              ]
+            },
+            {
+              "label": "Ce que j'ajouterais",
+              "text": "- Une alerte par e-mail en cas d'échec, en plus du journal.\n- Une copie des sauvegardes sur un deuxième serveur, pour ne pas tout perdre si la VM tombe.\n- La sauvegarde de plusieurs switchs avec le même script.\n- Une synchronisation de l'heure (NTP) fonctionnelle sur le switch, pour des journaux plus fiables."
+            }
+          ]
         }
       ]
     },
