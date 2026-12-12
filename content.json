@@ -607,6 +607,66 @@
     "intro": "Je suis l'arrivée de l'IA générative et des agents IA dans les entreprises : ce qu'ils apportent, les risques qu'ils créent pour la sécurité et les données, et le cadre légal qui les encadre.",
     "articles": [
       {
+        "date": "11 décembre 2026",
+        "iso": "2026-12-11",
+        "cat": "Réseaux",
+        "type": "Réseaux",
+        "title": "Agents IA : Cato Networks fait évoluer son architecture SASE pour bloquer les attaques en temps réel",
+        "source": "Le Monde Informatique",
+        "author": "Louise Costa",
+        "site": "lemondeinformatique.fr",
+        "url": "https://www.lemondeinformatique.fr/donnees-ia/cato-networks-adapte-son-architecture-de-securite-a-l-essor-des-agents-ia",
+        "keywords": "SASE, agents IA, Zero Trust, SOC, prévention en temps réel",
+        "points": [
+          "Pour le patron de Cato Networks, les agents IA ne créent pas de nouvelles attaques mais les industrialisent : ils cherchent des failles en parallèle et à grande vitesse.",
+          "Il estime que le délai entre la découverte d'une faille et son correctif, ainsi que la détection classique par SIEM et XDR, ne suffisent plus face à ces attaques automatisées.",
+          "Cato mise sur une plateforme SASE unique qui croise réseau, cloud et vulnérabilités, et rappelle que le Zero Trust doit aussi couvrir les agents internes de l'entreprise."
+        ],
+        "impact": "Un service informatique doit penser la sécurité réseau comme une plateforme unifiée capable de bloquer automatiquement, et surveiller les droits de ses propres agents IA dans la durée.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
+        "date": "9 décembre 2026",
+        "iso": "2026-12-09",
+        "cat": "IA",
+        "type": "Technologique",
+        "title": "IA au travail : la BCE montre que les gains de productivité restent limités",
+        "source": "Le Monde Informatique",
+        "author": "Mohamed Ali Souissi",
+        "site": "lemondeinformatique.fr",
+        "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-la-bce-souligne-les-limites-des-gains-de-productivite",
+        "keywords": "IA générative, productivité, BCE, adoption, formation",
+        "points": [
+          "Selon une enquête de la Banque centrale européenne, 56 % des salariés qui utilisent l'IA disent produire davantage, mais près de la moitié ne voient pas de vrai gain.",
+          "Le temps passé à vérifier et corriger les réponses de l'IA réduit le bénéfice, par exemple pour du code qui bloque ensuite à la revue et à l'intégration.",
+          "Les chercheurs rappellent que la formation et l'adaptation des processus sont nécessaires, et que les coûts peuvent arriver avant les bénéfices."
+        ],
+        "impact": "Une entreprise qui déploie l'IA doit prévoir la formation et revoir ses processus, sinon le gain de temps sur une tâche ne se retrouve pas à l'échelle du service.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
+        "date": "8 décembre 2026",
+        "iso": "2026-12-08",
+        "cat": "Cybersécurité",
+        "type": "Cybersécurité",
+        "title": "Okta alerte sur la multiplication des agents IA en entreprise et sur la gestion de leurs identités",
+        "source": "Le Monde Informatique",
+        "author": "Mohamed Ali Souissi",
+        "site": "lemondeinformatique.fr",
+        "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-okta-alerte-sur-la-proliferation-des-agents-ia-en-entreprise",
+        "keywords": "gestion des identités, agents IA, IAM, moindre privilège, AI Act",
+        "points": [
+          "Un audit d'Okta a recensé plus de 4 400 agents IA actifs dans une entreprise de 40 000 salariés, souvent déployés plus vite que leurs accès ne sont maîtrisés.",
+          "Avec des comptes de service et des clés API partagées, il devient difficile de savoir qui est à l'origine d'une action ; Okta recommande une identité propre et des droits limités pour chaque agent.",
+          "L'éditeur prévoit aussi plus de correctifs ratés, car l'IA accélère la découverte de failles, et conseille de pouvoir couper vite une session compromise."
+        ],
+        "impact": "Les équipes infrastructure doivent inventorier les agents IA comme des comptes à part entière dans l'annuaire et leur appliquer le principe du moindre privilège.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
         "date": "8 décembre 2026",
         "iso": "2026-12-08",
         "cat": "Réglementation",
