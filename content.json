@@ -607,6 +607,66 @@
     "intro": "Je suis l'arrivée de l'IA générative et des agents IA dans les entreprises : ce qu'ils apportent, les risques qu'ils créent pour la sécurité et les données, et le cadre légal qui les encadre.",
     "articles": [
       {
+        "date": "14 décembre 2026",
+        "iso": "2026-12-14",
+        "cat": "Cybersécurité",
+        "type": "Cybersécurité",
+        "title": "Failles découvertes par l'IA : seules 26 % des grandes organisations pensent pouvoir les corriger en 24 heures",
+        "source": "Le Monde Informatique",
+        "author": "Mohamed Ali Souissi",
+        "site": "lemondeinformatique.fr",
+        "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-seules-26-des-organisations-s-estiment-capables-de-corriger-une-faille-critique-en-moins-de-24-heures",
+        "keywords": "IA de pointe, gestion des vulnérabilités, correctifs, SOC, agents IA",
+        "points": [
+          "Une étude Capgemini menée auprès de 1 050 responsables cyber montre que seuls 26 % se disent capables de corriger en moins de 24 heures une faille critique trouvée grâce à l'IA.",
+          "82 % estiment que les modèles d'IA les plus avancés ont surtout renforcé les attaquants, qui découvrent des vulnérabilités plus vite et en plus grand nombre.",
+          "Seules 10 % des organisations utilisent déjà ces modèles en production pour se défendre, freinées par le manque de compétences, les coûts et la souveraineté des données."
+        ],
+        "impact": "Un service informatique doit accélérer son cycle de correctifs (inventaire, tests, déploiement) car le délai entre la découverte d'une faille et son exploitation se réduit fortement.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
+        "date": "14 décembre 2026",
+        "iso": "2026-12-14",
+        "cat": "IA",
+        "type": "Technologique",
+        "title": "IA en entreprise : préparer ses données compte plus que le choix du modèle",
+        "source": "Le Monde Informatique",
+        "author": "Paul Larmaraud",
+        "site": "lemondeinformatique.fr",
+        "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-en-entreprise-pourquoi-le-socle-de-donnees-precede-le-modele",
+        "keywords": "ajustement de modèles, données d'entreprise, Palantir, gouvernance des données, souveraineté",
+        "points": [
+          "Palantir et Thinking Machines Lab s'associent pour permettre aux entreprises d'ajuster des modèles d'IA existants à partir de leurs propres données métier.",
+          "Selon les deux sociétés, le client reste propriétaire du modèle ajusté, mais la licence du modèle de départ et les conditions d'export limitent cette indépendance.",
+          "L'article rappelle qu'un modèle spécialisé n'est pas toujours utile et que le vrai prérequis est un socle de données propre : sources fiables, droits d'accès et traçabilité."
+        ],
+        "impact": "Avant de lancer un projet d'IA, la DSI doit d'abord cartographier ses données, fixer les droits d'accès et garder une trace des décisions, sinon l'outil restera peu fiable.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
+        "date": "11 décembre 2026",
+        "iso": "2026-12-11",
+        "cat": "Réglementation",
+        "type": "Juridique / réglementaire",
+        "title": "NIS 2 et DORA : députés et sénateurs trouvent un accord sur la loi de transposition française",
+        "source": "Le Monde Informatique",
+        "author": "Louise Costa",
+        "site": "lemondeinformatique.fr",
+        "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-et-dora-un-accord-parlementaire-debloque-la-transposition-francaise",
+        "keywords": "NIS 2, DORA, ANSSI, conformité, gestion des incidents",
+        "points": [
+          "Une commission mixte paritaire a trouvé le 10 décembre un compromis sur le projet de loi qui transpose NIS 2, DORA et la directive sur les entités critiques, bloqué depuis 2025.",
+          "Plus de 15 000 organisations pourraient être concernées : enregistrement auprès de l'ANSSI, déclaration des incidents importants, mesures de sécurité et responsabilité des dirigeants.",
+          "Le texte n'est pas encore définitif : il doit être voté par l'Assemblée nationale et le Sénat, et l'article interdisant les portes dérobées dans le chiffrement a été retiré."
+        ],
+        "impact": "Les entreprises concernées doivent dès maintenant vérifier si elles entrent dans le périmètre, évaluer leur niveau de sécurité et formaliser leur procédure de gestion des incidents.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
         "date": "11 décembre 2026",
         "iso": "2026-12-11",
         "cat": "Cybersécurité",
