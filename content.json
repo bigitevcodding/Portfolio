@@ -704,7 +704,8 @@
         ],
         "impact": "Les équipes sécurité vont voir arriver des outils français de détection et de réponse dopés à l'IA, et les compétences SOC + IA deviennent un atout recherché.",
         "avis": "À compléter : ton avis en une ou deux phrases.",
-        "notes": {}
+        "notes": {},
+        "note": 32
       },
       {
         "date": "7 décembre 2026",
@@ -724,7 +725,8 @@
         ],
         "impact": "Le service informatique doit cadrer les agents (inventaire, coûts, accès aux applications métiers) et travailler avec les métiers pour décider qui en est responsable.",
         "avis": "À compléter : ton avis en une ou deux phrases.",
-        "notes": {}
+        "notes": {},
+        "note": 22
       },
       {
         "date": "4 décembre 2026",
@@ -744,7 +746,8 @@
         ],
         "impact": "Le service informatique doit cartographier où la cryptographie est utilisée (PKI, VPN, certificats, authentification) et exiger des fournisseurs des solutions capables d'évoluer.",
         "avis": "À compléter : ton avis en une ou deux phrases.",
-        "notes": {}
+        "notes": {},
+        "note": 33
       },
       {
         "date": "3 décembre 2026",
@@ -764,7 +767,8 @@
         ],
         "impact": "Pour une entreprise, la qualité et la gouvernance des données deviennent la condition pour déployer des agents IA fiables, et le choix du cloud se fait de plus en plus autour de ces plateformes de données.",
         "avis": "À compléter : ton avis en une ou deux phrases.",
-        "notes": {}
+        "notes": {},
+        "note": 23
       },
       {
         "date": "2 décembre 2026",
@@ -783,8 +787,9 @@
           "L'auteur conseille d'inventorier les agents et leurs accès, d'exiger une validation humaine pour les actions sensibles et de mesurer le temps de correction des failles."
         ],
         "impact": "Avant d'acheter de nouveaux outils, le service informatique doit savoir quels agents tournent dans l'entreprise, qui en est responsable et à quelles ressources ils accèdent.",
-        "avis": "À compléter : ton avis en une ou deux phrases.",
-        "notes": {}
+        "avis": "On apprend beaucoup de chose et de bons chiffres sur l'utilisation de l'IA en entreprise, le piratage est souvent de l'intérieur notamment à cause de L'IA en production dans certaines entreprises.",
+        "notes": {},
+        "note": 35
       },
       {
         "date": "1 décembre 2026",
@@ -803,8 +808,9 @@
           "Les chercheurs soupçonnent le vol d'un certificat servant à Microsoft pour publier ses paquets ; Microsoft conseille de bloquer la version 1.26.0 et de renouveler tous les secrets exposés."
         ],
         "impact": "Un outil d'IA est aussi une dépendance logicielle : le service informatique doit épingler les versions, surveiller ses pipelines CI/CD et pouvoir révoquer vite les identifiants cloud.",
-        "avis": "À compléter : ton avis en une ou deux phrases.",
-        "notes": {}
+        "avis": "Auteur vérifié et reconnu",
+        "notes": {},
+        "note": 24
       },
       {
         "date": "1 décembre 2026",
@@ -823,8 +829,9 @@
           "AWS lance aussi Assurance pour auditer la conformité des agents et Continuum pour détecter et corriger les vulnérabilités en continu, y compris dans la chaîne d'approvisionnement logicielle."
         ],
         "impact": "La gestion des identités et des droits, déjà centrale en infrastructure, s'étend aux agents IA : les équipes cloud devront les gérer comme des comptes à part entière.",
-        "avis": "À compléter : ton avis en une ou deux phrases.",
-        "notes": {}
+        "avis": "Ross kelly est un indépendant, je suis aller voir son linkedIn il possède plus de 500 relations mais ne sachant pas vraiment qui est cette personne je ne peux me fier a ses affirmations",
+        "notes": {},
+        "note": 15
       },
       {
         "date": "1 décembre 2026",
@@ -844,7 +851,8 @@
         ],
         "impact": "Les entreprises doivent suivre de près la solidité de leur chiffrement et commencer à préparer la migration vers la cryptographie post-quantique, sans céder aux rumeurs.",
         "avis": "À compléter : ton avis en une ou deux phrases.",
-        "notes": {}
+        "notes": {},
+        "note": 31
       },
       {
         "date": "27 novembre 2026",
