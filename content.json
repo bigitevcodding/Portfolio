@@ -607,6 +607,66 @@
     "intro": "Je suis l'arrivée de l'IA générative et des agents IA dans les entreprises : ce qu'ils apportent, les risques qu'ils créent pour la sécurité et les données, et le cadre légal qui les encadre.",
     "articles": [
       {
+        "date": "11 décembre 2026",
+        "iso": "2026-12-11",
+        "cat": "Cybersécurité",
+        "type": "Cybersécurité",
+        "title": "Agents IA : Cato Networks veut passer de la détection à la prévention en temps réel",
+        "source": "Le Monde Informatique",
+        "author": "Louise Costa",
+        "site": "lemondeinformatique.fr",
+        "url": "https://www.lemondeinformatique.fr/donnees-ia/cato-networks-adapte-son-architecture-de-securite-a-l-essor-des-agents-ia",
+        "keywords": "IA agentique, SASE, Zero Trust, SOC, prévention",
+        "points": [
+          "Selon le PDG de Cato Networks, les agents IA ne créent pas de nouvelles attaques mais les industrialisent : des milliers d'agents peuvent viser une même cible en parallèle.",
+          "Il estime que le modèle « détecter puis intervenir » des SOC, SIEM et XDR arrive trop tard et plaide pour une plateforme unique qui bloque automatiquement en temps réel.",
+          "Les entreprises pourraient compter dix à cent fois plus d'agents internes que de salariés : il faut surveiller leur comportement en continu, pas seulement leurs droits au déploiement."
+        ],
+        "impact": "Un service informatique doit traiter deux chantiers à la fois : se protéger des agents IA des attaquants et contrôler en permanence les agents IA qu'il déploie lui-même.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
+        "date": "11 décembre 2026",
+        "iso": "2026-12-11",
+        "cat": "Cloud",
+        "type": "Cloud",
+        "title": "Copilot Studio : les règles de blocage des agents IA dans Defender doivent être recréées avant le 23 décembre",
+        "source": "Computerworld",
+        "author": "Taryn Plumb",
+        "site": "computerworld.com",
+        "url": "https://www.computerworld.com/article/4259987/microsoft-gives-copilot-studio-customers-until-december-23-to-preserve-real-time-ai-agent-protections.html",
+        "keywords": "Microsoft 365, Copilot Studio, Microsoft Defender, agents IA, gouvernance",
+        "points": [
+          "Microsoft retire le 23 décembre 2026 l'ancienne intégration entre Copilot Studio et Defender, et les règles de blocage existantes ne seront pas reprises.",
+          "Sans nouvelles règles, les agents passent en simple mode audit : leurs actions sont journalisées et signalées, mais plus aucune n'est bloquée.",
+          "Les experts conseillent de recréer les règles dès maintenant et de tester qu'elles bloquent vraiment, car la règle par défaut se contente de surveiller."
+        ],
+        "impact": "Un administrateur Microsoft 365 qui néglige cette échéance de fin d'année perd sans aucun message d'erreur la protection de ses agents contre les fuites de secrets ou les envois vers des domaines dangereux.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
+        "date": "11 décembre 2026",
+        "iso": "2026-12-11",
+        "cat": "IA",
+        "type": "Technologique",
+        "title": "OCDE : l'IA générative reste surtout utilisée pour des tâches secondaires au travail",
+        "source": "Next",
+        "author": "Martin Clavey",
+        "site": "next.ink",
+        "url": "https://next.ink/273767/lia-generative-en-entreprise-une-utilisation-pour-des-taches-superficielles/",
+        "keywords": "IA générative, OCDE, adoption, usages en entreprise, confidentialité",
+        "points": [
+          "Une enquête de l'OCDE, avec Google et Ipsos, auprès d'environ 70 000 personnes dans 62 pays montre que seuls 6 % des actifs utilisent l'IA générative chaque jour pour leur travail.",
+          "L'IA sert surtout à des tâches annexes : 20 % des salariés l'emploient pour la partie la plus importante de leur travail, contre 50 % pour leur travail en général.",
+          "Dans les pays de l'OCDE, les principaux freins cités sont la confidentialité des données et les risques de biais ou de manipulation."
+        ],
+        "impact": "Pour réussir un déploiement d'IA, une entreprise doit d'abord rassurer sur la protection des données et cibler des usages métier utiles, plutôt que simplement ouvrir l'accès à un outil.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
         "date": "8 décembre 2026",
         "iso": "2026-12-08",
         "cat": "Réglementation",
@@ -1171,6 +1231,10 @@
       {
         "label": "LeMagIT : actualités IT",
         "url": "https://www.lemagit.fr/actualites"
+      },
+      {
+        "label": "Computerworld : actualité IT (en anglais)",
+        "url": "https://www.computerworld.com/"
       }
     ],
     "doc": "",
