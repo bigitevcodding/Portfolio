@@ -607,6 +607,66 @@
     "intro": "Je suis l'arrivée de l'IA générative et des agents IA dans les entreprises : ce qu'ils apportent, les risques qu'ils créent pour la sécurité et les données, et le cadre légal qui les encadre.",
     "articles": [
       {
+        "date": "15 décembre 2026",
+        "iso": "2026-12-15",
+        "cat": "Réglementation",
+        "type": "Juridique / réglementaire",
+        "title": "Quality Jobs Act : l'UE veut interdire qu'un algorithme décide seul d'un licenciement",
+        "source": "Commission européenne",
+        "author": "Commission européenne (DG Emploi, affaires sociales et inclusion)",
+        "site": "employment-social-affairs.ec.europa.eu",
+        "url": "https://employment-social-affairs.ec.europa.eu/policies-and-activities/rights-work/quality-jobs-companies-and-workers-europe_en",
+        "keywords": "gestion algorithmique, IA au travail, droit du travail, supervision humaine, données personnelles",
+        "points": [
+          "La Commission européenne propose une directive selon laquelle un algorithme ne pourra plus décider seul d'un licenciement, d'un non-renouvellement de contrat ou d'une sanction.",
+          "Les salariés pourront demander une explication des décisions importantes prises par algorithme et exiger qu'un humain les réexamine.",
+          "Le texte interdit aussi de traiter les données cérébrales des salariés ou de prédire leur comportement ; il doit encore être adopté par le Parlement et le Conseil."
+        ],
+        "impact": "Une entreprise qui utilise des outils d'IA pour gérer son personnel devra prévoir une validation humaine, pouvoir expliquer les décisions de ses outils et vérifier les données qu'ils traitent.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
+        "date": "15 décembre 2026",
+        "iso": "2026-12-15",
+        "cat": "Infrastructure",
+        "type": "Infrastructure",
+        "title": "Agents IA : Cloudflare propose d'installer sa plateforme dans les datacenters des entreprises",
+        "source": "Le Monde Informatique",
+        "author": "Louise Costa",
+        "site": "lemondeinformatique.fr",
+        "url": "https://www.lemondeinformatique.fr/donnees-ia/cloudflare-veut-rapprocher-ses-infrastructures-des-entreprises-pour-faire-tourner-les-agents-ia",
+        "keywords": "agents IA, CPU, cloud privé, on-premise, serverless",
+        "points": [
+          "Selon Cloudflare, les agents IA consomment surtout du processeur (CPU) pour exécuter du code et appeler des outils, et le monde risque d'en manquer.",
+          "Avec Cloudflare Everywhere, certaines grandes entreprises et entités souveraines pourront faire tourner une partie de sa plateforme dans leur propre datacenter.",
+          "Cloudflare juge trop coûteux de donner une machine virtuelle ou un conteneur à chaque agent et mise sur des environnements d'exécution plus légers."
+        ],
+        "impact": "Un service informatique qui prévoit de déployer des agents IA doit anticiper ses besoins en CPU et en serveurs, et pas seulement en GPU.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
+        "date": "14 décembre 2026",
+        "iso": "2026-12-14",
+        "cat": "Cybersécurité",
+        "type": "Cybersécurité",
+        "title": "Des pirates aidés par l'IA ont visé près de 80 agences gouvernementales américaines via une faille IIS",
+        "source": "Le Monde Informatique",
+        "author": "Louise Costa",
+        "site": "lemondeinformatique.fr",
+        "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-l-ia-utilisee-pour-cibler-pres-de-80-agences-gouvernementales-americaines",
+        "keywords": "IIS, vulnérabilité, IA offensive, cyberattaque, gestion des correctifs",
+        "points": [
+          "D'après des données examinées par Reuters, environ 80 agences américaines, dont la NASA, ont été touchées par deux pirates exploitant une faille récente du serveur web Microsoft IIS.",
+          "Les attaquants ont utilisé des outils d'IA pour accélérer leurs intrusions ; un dirigeant de SocRadar estime qu'ils pouvaient aller jusqu'à 100 fois plus vite.",
+          "Des identifiants et des courriels auraient été volés, et des sociétés de sécurité estiment que plus de 300 organisations ont pu être ciblées."
+        ],
+        "impact": "Avec l'IA, les attaquants exploitent une faille beaucoup plus vite : un service informatique doit appliquer les correctifs critiques de ses serveurs exposés, comme IIS, en quelques heures.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
         "date": "11 décembre 2026",
         "iso": "2026-12-11",
         "cat": "Cybersécurité",
@@ -1243,6 +1303,10 @@
       {
         "label": "Computerworld : actualité IT (en anglais)",
         "url": "https://www.computerworld.com/"
+      },
+      {
+        "label": "Commission européenne : emploi et affaires sociales",
+        "url": "https://employment-social-affairs.ec.europa.eu/"
       }
     ],
     "doc": "",
