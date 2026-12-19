@@ -607,6 +607,66 @@
     "intro": "Je suis l'arrivée de l'IA générative et des agents IA dans les entreprises : ce qu'ils apportent, les risques qu'ils créent pour la sécurité et les données, et le cadre légal qui les encadre.",
     "articles": [
       {
+        "date": "17 décembre 2026",
+        "iso": "2026-12-17",
+        "cat": "Cloud",
+        "type": "Cloud",
+        "title": "Microsoft Copilot s'ouvre à Mistral Large 4 : où partent les données de l'entreprise ?",
+        "source": "Le Monde Informatique",
+        "author": "Mohamed Ali Souissi",
+        "site": "lemondeinformatique.fr",
+        "url": "https://www.lemondeinformatique.fr/donnees-ia/microsoft-copilot-s-ouvre-a-mistral-large-4-et-etend-l-acces-a-grok",
+        "keywords": "Microsoft 365 Copilot, Mistral AI, Grok, localisation des données, administration",
+        "points": [
+          "Microsoft ajoute le modèle français Mistral Large 4 à Copilot Cowork, d'abord pour les clients de son programme Frontier.",
+          "Il est désactivé par défaut : un administrateur doit l'activer et accepter les conditions de Mistral, qui s'engage à traiter les données des clients européens dans l'UE et l'AELE.",
+          "L'accès aux modèles Grok est aussi élargi, mais ils ne sont pas couverts par les engagements de Microsoft sur le traitement des données en Europe."
+        ],
+        "impact": "L'administrateur Microsoft 365 doit choisir quels modèles autoriser, pour quels utilisateurs, et vérifier où chaque modèle traite les données.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
+        "date": "17 décembre 2026",
+        "iso": "2026-12-17",
+        "cat": "IA",
+        "type": "Technologique",
+        "title": "Gemini Titanium : Google réserve son IA de recherche de failles à des partenaires autorisés",
+        "source": "Le Monde Informatique",
+        "author": "Mohamed Ali Souissi",
+        "site": "lemondeinformatique.fr",
+        "url": "https://www.lemondeinformatique.fr/donnees-ia/avec-gemini-titanium-google-muscle-son-arsenal-de-cyberdefense",
+        "keywords": "Gemini Titanium, vulnérabilités, zero-day, CodeMender, cyberdéfense",
+        "points": [
+          "Google a lancé le 16 décembre Gemini Titanium, un modèle d'IA conçu pour la cybersécurité : recherche de failles, analyse de logiciels malveillants et aide à la correction.",
+          "Selon Google, il a permis de trouver plus de 100 failles inconnues en 48 heures ; ces chiffres viennent de l'éditeur.",
+          "Il n'est pas ouvert au grand public : l'accès est limité à des partenaires autorisés, avec un contrôle renforcé."
+        ],
+        "impact": "Si les failles sont découvertes plus vite, les équipes informatiques devront aussi trier, tester et déployer les correctifs plus rapidement.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
+        "date": "16 décembre 2026",
+        "iso": "2026-12-16",
+        "cat": "Cybersécurité",
+        "type": "Cybersécurité",
+        "title": "IA en entreprise : 95 % des grandes entreprises l'ont déployée, 10 % la protègent vraiment",
+        "source": "Le Monde Informatique",
+        "author": "Louise Costa",
+        "site": "lemondeinformatique.fr",
+        "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-en-entreprise-95-des-organisations-l-adoptent-mais-seules-10-sont-suffisamment-protegees",
+        "keywords": "étude Accenture, sécurité de l'IA, moindre privilège, résilience, agents IA",
+        "points": [
+          "Selon une étude d'Accenture auprès de 2 275 dirigeants de grandes entreprises, 95 % utilisent des outils d'IA avancés, mais 10 % seulement ont tous les contrôles nécessaires pour les protéger.",
+          "96 % des entreprises interrogées ont vu augmenter les cyberattaques impliquant l'IA en un an, et 15 % seulement ont testé leur capacité à contenir une attaque et à redémarrer.",
+          "Accenture conseille de donner à chaque agent IA sa propre identité, des droits limités et une validation humaine pour les actions sensibles."
+        ],
+        "impact": "Un service informatique doit inventorier ses outils d'IA, limiter leurs droits et tester régulièrement son plan de reprise après incident.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
         "date": "15 décembre 2026",
         "iso": "2026-12-15",
         "cat": "Réglementation",
