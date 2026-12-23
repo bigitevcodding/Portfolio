@@ -607,6 +607,66 @@
     "intro": "Je suis l'arrivée de l'IA générative et des agents IA dans les entreprises : ce qu'ils apportent, les risques qu'ils créent pour la sécurité et les données, et le cadre légal qui les encadre.",
     "articles": [
       {
+        "date": "22 décembre 2026",
+        "iso": "2026-12-22",
+        "cat": "Cybersécurité",
+        "type": "Cybersécurité",
+        "title": "Cyberattaques par agents IA : l'État demande aux entreprises de pouvoir se couper d'Internet",
+        "source": "Le Monde Informatique",
+        "author": "Mohamed Ali Souissi",
+        "site": "lemondeinformatique.fr",
+        "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-agentiques-les-entreprises-invitees-a-se-preparer-a-une-deconnexion-d-internet",
+        "keywords": "ANSSI, C4, IA agentique, continuité d'activité, MFA",
+        "points": [
+          "Le C4, qui réunit l'ANSSI et les services de cyberdéfense de l'État, alerte sur des attaques menées par des agents IA capables d'enchaîner reconnaissance, exploitation et déplacement latéral en quelques minutes.",
+          "Les délais se raccourcissent : une faille récente a été visée environ 13 heures après la publication de son correctif.",
+          "Le C4 recommande de retirer d'Internet ce qui n'a pas besoin d'y être, de généraliser la MFA, de surveiller les flux et de prévoir une déconnexion rapide dans le plan de continuité."
+        ],
+        "impact": "Le service informatique doit réduire sa surface exposée, accélérer ses correctifs et tester un scénario de coupure d'Internet dans son PCA/PRA.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
+        "date": "22 décembre 2026",
+        "iso": "2026-12-22",
+        "cat": "IA",
+        "type": "Technologique",
+        "title": "Box permet aux agents Claude de lire, créer et enregistrer des documents d'entreprise",
+        "source": "Le Monde Informatique",
+        "author": "Mohamed Ali Souissi",
+        "site": "lemondeinformatique.fr",
+        "url": "https://www.lemondeinformatique.fr/donnees-ia/box-etend-les-capacites-agentiques-de-claude-aux-contenus-d-entreprise",
+        "keywords": "agents IA, Box, Claude, MCP, gouvernance des données",
+        "points": [
+          "Le connecteur de Box pour Claude permet désormais à l'IA de retrouver des fichiers, de produire des documents et de les enregistrer directement dans Box.",
+          "Box s'appuie sur une extension du protocole MCP pour transmettre tous les types de fichiers et propose des compétences métier pour l'assurance et la recherche clinique.",
+          "Box affirme conserver ses droits d'accès, mais la journalisation des actions de l'agent et la durée de conservation des fichiers ne sont pas précisées."
+        ],
+        "impact": "Avant d'autoriser un agent IA à écrire dans le stockage de l'entreprise, la DSI doit vérifier les droits accordés, la traçabilité des actions et la conservation des données.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
+        "date": "21 décembre 2026",
+        "iso": "2026-12-21",
+        "cat": "Infrastructure",
+        "type": "Infrastructure",
+        "title": "Un datacenter géant prévu pour l'IA d'Anthropic ralenti par un effondrement et un manque de financement",
+        "source": "Le Monde Informatique",
+        "author": "Elgodjam Hanna",
+        "site": "lemondeinformatique.fr",
+        "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/nscale-un-effondrement-partiel-fragilise-le-chantier-de-son-datacenter-destine-a-anthropic",
+        "keywords": "datacenter, Nscale, capacité de calcul, financement, dépendance fournisseur",
+        "points": [
+          "Une partie de la structure métallique du futur datacenter de Nscale en Virginie-Occidentale, prévu pour fournir jusqu'à 460 MW à Anthropic, s'est effondrée début décembre lors de vents violents.",
+          "Le chantier était déjà ralenti car Nscale n'a pas encore bouclé son financement ; la reprise est visée au premier trimestre 2027.",
+          "Anthropic peut rompre le contrat si certaines échéances ne sont pas tenues, alors que ce client représente environ 40 % des futures commandes de Nscale."
+        ],
+        "impact": "Les capacités de calcul de l'IA reposent sur des chantiers fragiles : une entreprise qui dépend d'un service d'IA doit prévoir des solutions de repli en cas de retard ou de pénurie.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
         "date": "18 décembre 2026",
         "iso": "2026-12-18",
         "cat": "Cybersécurité",
