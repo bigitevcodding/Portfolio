@@ -607,6 +607,66 @@
     "intro": "Je suis l'arrivée de l'IA générative et des agents IA dans les entreprises : ce qu'ils apportent, les risques qu'ils créent pour la sécurité et les données, et le cadre légal qui les encadre.",
     "articles": [
       {
+        "date": "18 décembre 2026",
+        "iso": "2026-12-18",
+        "cat": "Cybersécurité",
+        "type": "Cybersécurité",
+        "title": "Face aux progrès de l'IA, l'ANSSI demande de renforcer les clés RSA et ECC",
+        "source": "Le Monde Informatique",
+        "author": "Mohamed Ali Souissi",
+        "site": "lemondeinformatique.fr",
+        "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/face-aux-progres-de-l-ia-l-anssi-recommande-de-renforcer-la-cryptographie-rsa-et-ecc",
+        "keywords": "ANSSI, cryptographie, RSA, courbes elliptiques, post-quantique",
+        "points": [
+          "L'ANSSI conseille désormais au moins 3 072 bits pour RSA et 384 bits pour les courbes elliptiques, car l'IA accélère la recherche de failles en cryptographie.",
+          "C'est une mesure de transition : elle ne remplace pas la migration vers la cryptographie post-quantique, attendue pour les systèmes sensibles d'ici fin 2030.",
+          "Google et Cloudflare suivent le même mouvement en abandonnant progressivement les certificats basés sur la courbe P-256."
+        ],
+        "impact": "Le service informatique doit recenser où la cryptographie est utilisée (certificats, VPN, SSH, PKI interne), interroger ses fournisseurs et prévoir de pouvoir changer d'algorithme facilement.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
+        "date": "18 décembre 2026",
+        "iso": "2026-12-18",
+        "cat": "IA",
+        "type": "Technologique",
+        "title": "Meta prépare une version entreprise de son agent IA Muse",
+        "source": "Le Monde Informatique",
+        "author": "Mohamed Ali Souissi",
+        "site": "lemondeinformatique.fr",
+        "url": "https://www.lemondeinformatique.fr/donnees-ia/meta-prepare-muse-for-enterprise-pour-conquerir-les-grands-comptes",
+        "keywords": "Meta, Muse, agents IA, grands comptes, gestion des accès",
+        "points": [
+          "Selon une note interne, Meta veut lancer Muse for Enterprise au premier semestre 2027 pour concurrencer Microsoft, Google, OpenAI et Anthropic.",
+          "Le groupe monte une équipe commerciale dédiée et envisage de s'appuyer sur des intégrateurs comme Accenture, Deloitte ou IBM.",
+          "Sur Windows, Muse peut déjà manipuler des fichiers locaux et piloter des logiciels, ce qui pose des questions d'accès et de traçabilité."
+        ],
+        "impact": "Un agent capable d'agir sur le poste de travail oblige la DSI à définir ses droits, à cloisonner les données et à garder une trace de ses actions avant tout déploiement.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
+        "date": "18 décembre 2026",
+        "iso": "2026-12-18",
+        "cat": "Infrastructure",
+        "type": "Infrastructure",
+        "title": "Data centers IA : la demande électrique menace la stabilité du réseau américain",
+        "source": "Le Monde Informatique",
+        "author": "Elgodjam Hanna",
+        "site": "lemondeinformatique.fr",
+        "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/data-centers-l-explosion-de-la-demande-electrique-menace-la-stabilite-des-reseaux",
+        "keywords": "data centers, électricité, IA, PJM, résilience",
+        "points": [
+          "Le gestionnaire de réseau PJM, qui alimente environ 67 millions d'Américains, prévient que des coupures contrôlées sont possibles dès l'été 2027.",
+          "Les data centers liés à l'IA consomment en continu, alors que les centrales et les lignes ne se construisent pas assez vite.",
+          "PJM veut pouvoir demander aux gros consommateurs de réduire leur consommation ou de basculer sur leurs groupes électrogènes avant les particuliers."
+        ],
+        "impact": "L'énergie devient un risque pour la disponibilité des services cloud et IA : il faut en tenir compte dans le choix d'un hébergeur et dans le plan de continuité d'activité.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
         "date": "17 décembre 2026",
         "iso": "2026-12-17",
         "cat": "Cloud",
@@ -1367,6 +1427,10 @@
       {
         "label": "Commission européenne : emploi et affaires sociales",
         "url": "https://employment-social-affairs.ec.europa.eu/"
+      },
+      {
+        "label": "Le Monde Informatique : Infrastructure & Cloud",
+        "url": "https://www.lemondeinformatique.fr/infrastructure-cloud"
       }
     ],
     "doc": "",
