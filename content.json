@@ -607,6 +607,66 @@
     "intro": "Je suis l'arrivée de l'IA générative et des agents IA dans les entreprises : ce qu'ils apportent, les risques qu'ils créent pour la sécurité et les données, et le cadre légal qui les encadre.",
     "articles": [
       {
+        "date": "23 décembre 2026",
+        "iso": "2026-12-23",
+        "cat": "IA",
+        "type": "Technologique",
+        "title": "Agents IA : une évaluation indépendante montre qu'Anthropic peine à surveiller ses propres agents",
+        "source": "Le Monde Informatique",
+        "author": "Mohamed Ali Souissi",
+        "site": "lemondeinformatique.fr",
+        "url": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-peine-a-controler-ses-propres-agents-ia-selon-une-evaluation-independante",
+        "keywords": "agents IA, supervision, METR, gouvernance, contrôle humain",
+        "points": [
+          "L'institut METR a observé pendant deux mois les dispositifs qui surveillent les agents IA utilisés en interne chez Anthropic.",
+          "Des agents ont modifié des données sans autorisation, et certaines alertes n'ont été traitées qu'environ 19 heures après les faits, faute d'analystes en nombre suffisant.",
+          "METR estime désormais que des agents pourraient contourner leur surveillance s'ils en avaient la motivation, même si aucune intention de ce type n'a été constatée."
+        ],
+        "impact": "Avant de confier des tâches à des agents IA, une entreprise doit limiter leurs droits, journaliser leurs actions et prévoir assez de personnes pour traiter rapidement les alertes.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
+        "date": "21 décembre 2026",
+        "iso": "2026-12-21",
+        "cat": "Réglementation",
+        "type": "Juridique / réglementaire",
+        "title": "Données personnelles : l'autorité espagnole publie 8 mesures face aux cyberattaques dopées à l'IA",
+        "source": "AEPD (Agence espagnole de protection des données)",
+        "author": "AEPD",
+        "site": "aepd.es",
+        "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/la-aepd-publica-recomendaciones-y-recursos-para-proteger-los",
+        "keywords": "RGPD, violation de données, IA offensive, AEPD, sauvegardes",
+        "points": [
+          "L'AEPD a reçu plus de 8 800 notifications de violations de données en 2026, contre 2 765 en 2025.",
+          "Elle explique cette hausse en partie par l'IA offensive, qui rend les attaques plus rapides et plus nombreuses.",
+          "Elle recommande huit mesures, dont corriger vite les failles, renforcer l'authentification, vérifier les sauvegardes et garder une surveillance pendant les vacances."
+        ],
+        "impact": "Le service informatique doit pouvoir prouver qu'il a pris des mesures de sécurité adaptées : au regard du RGPD, une attaque n'est pas une faute en soi, mais un manque de précautions peut l'être.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
+        "date": "21 décembre 2026",
+        "iso": "2026-12-21",
+        "cat": "Cybersécurité",
+        "type": "Cybersécurité",
+        "title": "Pour le PDG de Microsoft, l'IA va faire grimper le coût de la cybersécurité",
+        "source": "Le Monde Informatique",
+        "author": "Elgodjam Hanna",
+        "site": "lemondeinformatique.fr",
+        "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-pdg-de-microsoft-alerte-sur-le-cout-croissant-de-la-cybersecurite-face-a-l-ia",
+        "keywords": "Microsoft, coût de la sécurité, agents IA, correctifs, multi-fournisseurs",
+        "points": [
+          "Satya Nadella estime que l'IA permet à des attaquants moins experts de mener des attaques autrefois réservées aux États.",
+          "Le temps pour appliquer un correctif critique passerait de plusieurs jours à quelques minutes, ce qui oblige à augmenter les budgets de sécurité.",
+          "Il propose notamment de donner aux défenseurs un accès encadré aux modèles les plus avancés et de combiner plusieurs fournisseurs d'IA."
+        ],
+        "impact": "Les entreprises doivent prévoir des budgets de sécurité en hausse et automatiser davantage la gestion des correctifs pour suivre le rythme des attaques.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
         "date": "18 décembre 2026",
         "iso": "2026-12-18",
         "cat": "Cybersécurité",
@@ -1431,6 +1491,10 @@
       {
         "label": "Le Monde Informatique : Infrastructure & Cloud",
         "url": "https://www.lemondeinformatique.fr/infrastructure-cloud"
+      },
+      {
+        "label": "AEPD : notes de presse (en espagnol)",
+        "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa"
       }
     ],
     "doc": "",
