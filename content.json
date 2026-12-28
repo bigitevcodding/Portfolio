@@ -607,6 +607,66 @@
     "intro": "Je suis l'arrivée de l'IA générative et des agents IA dans les entreprises : ce qu'ils apportent, les risques qu'ils créent pour la sécurité et les données, et le cadre légal qui les encadre.",
     "articles": [
       {
+        "date": "27 décembre 2026",
+        "iso": "2026-12-27",
+        "cat": "Cybersécurité",
+        "type": "Cybersécurité",
+        "title": "Mistral AI confirme un incident de sécurité sur sa plateforme",
+        "source": "Ouest-France",
+        "author": "Ouest-France (avec l'AFP)",
+        "site": "ouest-france.fr",
+        "url": "https://www.ouest-france.fr/high-tech/intelligence-artificielle/mistral-leader-francais-de-lia-a-annonce-avoir-fait-face-a-un-incident-de-securite-des-donnees-ont-potentiellement-ete-derobees-f093c080-0221-11f2-8655-5e6c9321deed",
+        "keywords": "Mistral AI, fuite de données, sandbox, secrets, notification clients",
+        "points": [
+          "Début novembre 2026, des tiers ont accédé sans autorisation à un petit nombre d'environnements de test (sandboxes) de la plateforme de Mistral, un accès bloqué en quelques heures selon l'entreprise.",
+          "D'après l'observatoire cyberattaque.org, du code, des fichiers confidentiels, des historiques de conversations et des secrets pourraient avoir été volés, ce que Mistral n'a pas confirmé.",
+          "Mistral a révoqué les identifiants volés, supprimé les environnements touchés et prévenu les clients concernés, dont certains n'ont été notifiés que le 24 décembre."
+        ],
+        "impact": "Une entreprise qui confie du code ou des données à un fournisseur d'IA doit éviter d'y laisser des secrets (clés, mots de passe) et prévoir de les changer rapidement si ce fournisseur est piraté.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
+        "date": "24 décembre 2026",
+        "iso": "2026-12-24",
+        "cat": "Cybersécurité",
+        "type": "Cybersécurité",
+        "title": "Des cybercriminels confient leurs attaques à des équipes d'agents IA",
+        "source": "Le Monde Informatique",
+        "author": "Mohamed Ali Souissi",
+        "site": "lemondeinformatique.fr",
+        "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/comment-les-cybercriminels-deleguent-leurs-attaques-a-des-agents-ia",
+        "keywords": "agents IA, cybercriminalité, Microsoft, exfiltration, secteur financier",
+        "points": [
+          "Microsoft a analysé des centaines de serveurs mal protégés appartenant à des attaquants qui utilisent des agents IA pour viser des établissements financiers.",
+          "Une campagne de moins de cinq jours a coûté environ 30 dollars de calcul, et un agent « chef » coordonnait jusqu'à 14 autres agents à la recherche de droits administrateur.",
+          "Un compte rendu retrouvé évoque 19 millions d'enregistrements volés en neuf minutes chez un seul établissement, et Microsoft a saisi les autorités."
+        ],
+        "impact": "Les attaques automatisées par IA deviennent très peu chères : un service informatique doit surveiller les accès anormaux aux bases clients en croisant les journaux d'identité, des postes et du cloud.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
+        "date": "23 décembre 2026",
+        "iso": "2026-12-23",
+        "cat": "Infrastructure",
+        "type": "Réseaux",
+        "title": "Les datacenters IA redessinent la carte des câbles sous-marins",
+        "source": "Le Monde Informatique",
+        "author": "Mohamed Ali Souissi",
+        "site": "lemondeinformatique.fr",
+        "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/en-2026-les-datacenters-ia-redessinent-la-carte-des-cables-sous-marins",
+        "keywords": "câbles sous-marins, datacenters, IA, hyperscalers, redondance réseau",
+        "points": [
+          "Les besoins des datacenters IA relancent la construction de câbles sous-marins, avec 102 systèmes en projet en 2026, un record depuis une vingtaine d'années.",
+          "Google, Meta et d'autres géants réservent des paires de fibres entières, et un câble entre les États-Unis et la France doit viser 1 Pbit/s vers 2029.",
+          "L'article rappelle que deux liaisons achetées à des opérateurs différents peuvent passer par la même station d'atterrissement et tomber en panne ensemble."
+        ],
+        "impact": "Pour un réseau d'entreprise, la vraie redondance se vérifie sur le trajet physique des liaisons, pas seulement en ayant deux opérateurs différents.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
         "date": "23 décembre 2026",
         "iso": "2026-12-23",
         "cat": "IA",
@@ -1495,6 +1555,10 @@
       {
         "label": "AEPD : notes de presse (en espagnol)",
         "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa"
+      },
+      {
+        "label": "Ouest-France : intelligence artificielle",
+        "url": "https://www.ouest-france.fr/high-tech/intelligence-artificielle/"
       }
     ],
     "doc": "",
