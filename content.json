@@ -607,6 +607,66 @@
     "intro": "Je suis l'arrivée de l'IA générative et des agents IA dans les entreprises : ce qu'ils apportent, les risques qu'ils créent pour la sécurité et les données, et le cadre légal qui les encadre.",
     "articles": [
       {
+        "date": "29 décembre 2026",
+        "iso": "2026-12-29",
+        "cat": "Cybersécurité",
+        "type": "Cybersécurité",
+        "title": "Satya Nadella demande de traiter les agents IA comme des risques internes",
+        "source": "Le Monde Informatique",
+        "author": "Mohamed Ali Souissi",
+        "site": "lemondeinformatique.fr",
+        "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/satya-nadella-appelle-a-traiter-les-agents-ia-comme-des-risques-internes",
+        "keywords": "agents IA, identité, moindre privilège, journalisation, Microsoft",
+        "points": [
+          "Le PDG de Microsoft estime que les agents IA peuvent se tromper ou être compromis, et qu'il faut donc les surveiller comme un risque interne.",
+          "Chaque agent devrait avoir sa propre identité, des droits limités à sa mission, des actions enregistrées de façon lisible et un bouton d'arrêt d'urgence.",
+          "L'article rappelle qu'une authentification correcte ne suffit pas : il faut aussi des contrôles métier, une validation humaine des opérations sensibles et des audits."
+        ],
+        "impact": "Un service informatique doit gérer les agents IA comme des comptes à part entière dans l'annuaire, avec moindre privilège, journaux et possibilité de les désactiver immédiatement.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
+        "date": "29 décembre 2026",
+        "iso": "2026-12-29",
+        "cat": "Cybersécurité",
+        "type": "Cybersécurité",
+        "title": "Attaques accélérées par l'IA : comment les RSSI s'organisent, y compris pendant les congés",
+        "source": "Le Monde Informatique",
+        "author": "Mohamed Ali Souissi",
+        "site": "lemondeinformatique.fr",
+        "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-comment-les-rssi-s-organisent-face-a-l-acceleration-des-attaques-par-ia",
+        "keywords": "RSSI, IA agentique, attaques automatisées, gestion de crise, NIS2",
+        "points": [
+          "Selon ESET, les attaquants utilisent surtout l'IA agentique pour aller plus vite et mener en parallèle des attaques classiques qui prenaient auparavant des semaines.",
+          "L'enchaînement de failles jugées peu graves devient rentable : il faut tout tenir à jour et réduire les services exposés sur Internet.",
+          "Le RSSI de Jamespot raconte comment son équipe a repéré et bloqué une activité suspecte à Noël, grâce à une réunion de pré-crise organisée avant les congés."
+        ],
+        "impact": "Une entreprise doit préparer ses périodes de congés (astreinte, procédures, retour d'expérience) et garder une supervision humaine, car un EDR seul ne suffit plus face à des attaques automatisées.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
+        "date": "28 décembre 2026",
+        "iso": "2026-12-28",
+        "cat": "Cloud",
+        "type": "Cloud",
+        "title": "SecNumCloud : l'État met 75 millions d'euros pour des services cloud et IA « de confiance »",
+        "source": "LeMagIT",
+        "author": "Philippe Ducellier",
+        "site": "lemagit.fr",
+        "url": "https://www.lemagit.fr/actualites/366656165/SecNumCloud-France-2030-met-75-millions-pour-developper-les-services-dIA",
+        "keywords": "SecNumCloud, cloud souverain, France 2030, OVHcloud, LLM-as-a-Service",
+        "points": [
+          "France 2030 finance à hauteur de 75 millions d'euros trois projets portés par OVHcloud, Cloud Temple et Scaleway.",
+          "Les fonds doivent enrichir les offres qualifiées SecNumCloud : données, gestion des identités, cybersécurité, MLOps et modèles de langage proposés en service.",
+          "L'objectif est d'offrir aux entreprises et aux administrations une alternative française aux grands clouds américains pour leurs données sensibles."
+        ],
+        "impact": "Une entreprise qui veut utiliser l'IA sur des données sensibles pourra plus facilement choisir un cloud qualifié par l'ANSSI, ce qui simplifie la conformité et la protection des données.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
         "date": "23 décembre 2026",
         "iso": "2026-12-23",
         "cat": "IA",
