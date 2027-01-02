@@ -607,6 +607,66 @@
     "intro": "Je suis l'arrivée de l'IA générative et des agents IA dans les entreprises : ce qu'ils apportent, les risques qu'ils créent pour la sécurité et les données, et le cadre légal qui les encadre.",
     "articles": [
       {
+        "date": "30 décembre 2026",
+        "iso": "2026-12-30",
+        "cat": "Réglementation",
+        "type": "Juridique / réglementaire",
+        "title": "Corée du Sud : les agents des centres d'appel publics pourront raccrocher aux assistants IA",
+        "source": "Korea JoongAng Daily",
+        "author": "Yonhap (agence de presse)",
+        "site": "koreajoongangdaily.com",
+        "url": "https://www.koreajoongangdaily.com/korea/korea-crafts-guidelines-to-protect-public-call-center-workers-from-disruptive-ai-callers/13047436",
+        "keywords": "agents IA, assistants vocaux, centres d'appel, encadrement, données personnelles",
+        "points": [
+          "Trois ministères sud-coréens ont publié des consignes d'urgence face aux assistants IA qui appellent les services publics à la place des usagers.",
+          "Les agents peuvent mettre fin à l'appel si l'IA ne dit pas qu'elle est une IA, rappelle au moins trois fois pour le même sujet, prolonge trop l'appel ou devient insultante.",
+          "Les éditeurs sont invités à faire s'identifier leurs IA, car certaines occupaient les lignes et demandaient des données personnelles sans vérification."
+        ],
+        "impact": "Une entreprise qui reçoit des appels doit se préparer à parler à des agents IA : règles pour les reconnaître, vérification d'identité renforcée et procédure pour couper les appels abusifs.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
+        "date": "29 décembre 2026",
+        "iso": "2026-12-29",
+        "cat": "Cybersécurité",
+        "type": "Cybersécurité",
+        "title": "Réponse à incident saturée par les attaques IA : les entreprises doivent prévoir un plan B",
+        "source": "LeMagIT",
+        "author": "Liz Hughes et Valéry Rieß-Marchive",
+        "site": "lemagit.fr",
+        "url": "https://www.lemagit.fr/actualites/366656166/Lorsque-la-reponse-a-incident-est-debordee-il-faut-un-plan-B",
+        "keywords": "réponse à incident, SOC, attaques IA, SLA, continuité",
+        "points": [
+          "Les prestataires de réponse à incident sont débordés, en partie à cause de la hausse des attaques menées avec des agents IA.",
+          "Avoir un contrat avec un prestataire ne garantit donc pas qu'il interviendra tout de suite : il faut vérifier ses délais réels et prévoir un second prestataire.",
+          "L'article conseille de garder une équipe interne capable de contenir l'attaque et de s'entraîner en supposant 12 à 24 heures d'attente avant l'arrivée des renforts."
+        ],
+        "impact": "Le service informatique doit savoir isoler seul un système attaqué, connaître ses serveurs critiques et décider à l'avance qui a le droit de les couper.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
+        "date": "28 décembre 2026",
+        "iso": "2026-12-28",
+        "cat": "Infrastructure",
+        "type": "Cybersécurité",
+        "title": "Serveurs d'impression PaperCut : des attaques assistées par IA enchaînent plusieurs failles",
+        "source": "Le Monde Informatique",
+        "author": "Mohamed Ali Souissi",
+        "site": "lemondeinformatique.fr",
+        "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/papercut-ng-et-mf-des-attaques-assistees-par-ia-exploitent-plusieurs-failles",
+        "keywords": "PaperCut, vulnérabilités, correctifs, attaques IA, exposition Internet",
+        "points": [
+          "Selon l'éditeur PaperCut, des attaquants utilisent l'IA pour combiner plusieurs failles de ses serveurs d'impression NG et MF accessibles depuis Internet.",
+          "Les correctifs complets arrivent avec les versions 26.0.8 et 25.0.15, et les versions 24 et plus anciennes ne seront pas corrigées.",
+          "En attendant, PaperCut demande de couper tout accès depuis Internet à ces serveurs, de passer par un VPN et de surveiller les comptes et les journaux."
+        ],
+        "impact": "Un serveur d'impression exposé sur Internet devient une porte d'entrée : il faut l'inventorier, le placer derrière un VPN et appliquer les correctifs très vite, car l'IA réduit le délai avant exploitation.",
+        "avis": "À compléter : ton avis en une ou deux phrases.",
+        "notes": {}
+      },
+      {
         "date": "23 décembre 2026",
         "iso": "2026-12-23",
         "cat": "IA",
@@ -1495,6 +1555,10 @@
       {
         "label": "AEPD : notes de presse (en espagnol)",
         "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa"
+      },
+      {
+        "label": "Korea JoongAng Daily : actualité Corée (en anglais)",
+        "url": "https://www.koreajoongangdaily.com/korea"
       }
     ],
     "doc": "",
